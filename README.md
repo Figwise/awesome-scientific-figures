@@ -74,6 +74,7 @@ Multi-panel figures with the labels journals ask for.
 - [cowplot](https://wilkelab.org/cowplot/) `OSS` - Panel assembly and annotation for ggplot2, from the author of *Fundamentals of Data Visualization*.
 - [svgutils](https://github.com/btel/svg_utils) `OSS` - Assemble SVG panels from any source in Python, without a GUI.
 - [Multipanelfigure](https://cran.r-project.org/package=multipanelfigure) `OSS` - Assemble panels from mixed sources, including bitmaps, into one labelled figure.
+- [Data Figure Studio](https://www.gofigure.online) `FREE` - Browser tool that arranges plots, images and PDF pages into a journal-width multi-panel figure with A/B/C labels and exports PNG, SVG, PDF, TIFF or PPTX at 300-1200 DPI, with no login and no watermark.
 
 ## Color and Accessibility
 
