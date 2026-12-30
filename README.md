@@ -74,6 +74,7 @@ Multi-panel figures with the labels journals ask for.
 - [cowplot](https://wilkelab.org/cowplot/) `OSS` - Panel assembly and annotation for ggplot2, from the author of *Fundamentals of Data Visualization*.
 - [svgutils](https://github.com/btel/svg_utils) `OSS` - Assemble SVG panels from any source in Python, without a GUI.
 - [Multipanelfigure](https://cran.r-project.org/package=multipanelfigure) `OSS` - Assemble panels from mixed sources, including bitmaps, into one labelled figure.
+- [PanelMill PPI](https://github.com/shuyao998/panelmill-ppi) `OSS` - Checks raster panel resolution at the intended print width, accounting for column gaps and margins, and flags undersized images in a CSV report.
 
 ## Color and Accessibility
 
